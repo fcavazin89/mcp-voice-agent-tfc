@@ -1,0 +1,7 @@
+{
+  "name": "MCP Voice Agent",
+  "description": "Um Agente de Controle Mestre (MCP) ativado por voz usando a Gemini Live API para interagir e realizar tarefas em tempo real.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}

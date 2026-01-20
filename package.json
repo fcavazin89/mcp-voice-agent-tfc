@@ -1,0 +1,35 @@
+{
+  "name": "mcp-voice-agent",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "concurrently \"npm run dev:client\" \"npm run dev:server\" \"npm run dev:agents\"",
+    "dev:client": "vite",
+    "dev:server": "cd server && node mcp-server.js",
+    "dev:agents": "py agent_s_server.py",
+    "build": "vite build",
+    "preview": "vite preview",
+    "build:pwa": "vite build",
+    "build:android": "npm run build:pwa && npx cap sync android",
+    "android": "npx cap open android"
+  },
+  "dependencies": {
+    "@google/genai": "^1.30.0",
+    "@heroicons/react": "^2.2.0",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0"
+  },
+  "devDependencies": {
+    "@capacitor/android": "^7.4.4",
+    "@capacitor/cli": "^7.4.4",
+    "@capacitor/core": "^7.4.4",
+    "@types/node": "^22.14.0",
+    "@vitejs/plugin-react": "^5.0.0",
+    "concurrently": "^9.2.1",
+    "typescript": "~5.8.2",
+    "vite": "^6.2.0",
+    "vite-plugin-pwa": "^1.2.0",
+    "workbox-window": "^7.4.0"
+  }
+}

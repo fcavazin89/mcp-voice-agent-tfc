@@ -1,0 +1,17 @@
+{
+    "name": "mcp-voice-agent-server",
+    "version": "1.0.0",
+    "description": "MCP Server for Voice Agent - executes system tasks",
+    "type": "module",
+    "main": "mcp-server.js",
+    "scripts": {
+        "start": "node mcp-server.js",
+        "dev": "node mcp-server.js"
+    },
+    "dependencies": {
+        "ws": "^8.18.0",
+        "node-fetch": "^3.3.2",
+        "systeminformation": "^5.23.5",
+        "puppeteer": "^22.0.0"
+    }
+}

@@ -1,0 +1,82 @@
+{
+    "tarefas_consolidadas": [
+        {
+            "id": "7xdt0tne1",
+            "title": "Pesquisar e criar conteúdo sobre Web3 e se Bitcoin é uma moeda.",
+            "status": "pending",
+            "type": "ui",
+            "categoria": "educacao",
+            "prioridade": "alta"
+        },
+        {
+            "id": "jkyrm8zq9",
+            "title": "Criar cronograma de estudos sobre engenharia de Blockchain.",
+            "status": "pending",
+            "type": "ui",
+            "categoria": "educacao",
+            "prioridade": "media"
+        },
+        {
+            "id": "marketplace_nft_consolidated",
+            "title": "Desenvolvimento do protótipo de marketplace para Gift Card NFT e revisão de componentes.",
+            "status": "pending",
+            "type": "ui",
+            "categoria": "desenvolvimento",
+            "prioridade": "alta",
+            "ids_originais": [
+                "easj6rweg",
+                "1rrx76mle",
+                "hpqu0yqg0",
+                "5sfdzyirg",
+                "e0op1wzd4"
+            ],
+            "nota": "Consolidadas 5 tarefas duplicadas em uma única tarefa"
+        },
+        {
+            "id": "projeto_rafael_consolidated",
+            "title": "Desenvolver o projeto para Rafael Ramirez.",
+            "status": "pending",
+            "type": "ui",
+            "categoria": "desenvolvimento",
+            "prioridade": "media",
+            "ids_originais": [
+                "z0jfh2l1b",
+                "uhyqfvbci"
+            ],
+            "nota": "Consolidadas 2 tarefas duplicadas em uma única tarefa"
+        },
+        {
+            "id": "6tu41zt6g",
+            "title": "Terminar o livro de engenharia de Blockchain e fazer a curadoria.",
+            "status": "pending",
+            "type": "ui",
+            "categoria": "educacao",
+            "prioridade": "media"
+        },
+        {
+            "id": "dg2u4vj49",
+            "title": "Fazer a curadoria de outros livros pendentes.",
+            "status": "pending",
+            "type": "ui",
+            "categoria": "educacao",
+            "prioridade": "baixa"
+        }
+    ],
+    "duplicatas_removidas": [
+        "easj6rweg",
+        "1rrx76mle",
+        "hpqu0yqg0",
+        "5sfdzyirg",
+        "e0op1wzd4",
+        "z0jfh2l1b",
+        "uhyqfvbci"
+    ],
+    "estatisticas": {
+        "total_original": 11,
+        "duplicatas": 7,
+        "tarefas_unicas": 6,
+        "alta_prioridade": 2,
+        "media_prioridade": 3,
+        "baixa_prioridade": 1
+    }
+}
